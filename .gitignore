@@ -1,0 +1,4 @@
+# Local DEM input and generated raster products are too large for normal Git,
+# and their source-data licence is not recorded in this repository.
+/不分幅_全台及澎湖DEM/
+/slope_20m_color*.png
